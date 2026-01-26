@@ -1,4 +1,6 @@
-[
+
+{
+"sites": [
   { "name": "电影天堂", "url": "http://caiji.dyttzyapi.com/api.php/provide/vod", "type": "cms", "search": 1 },
   { "name": "暴风资源", "url": "https://bfzyapi.com/api.php/provide/vod", "type": "cms", "search": 1 },
   { "name": "天涯资源", "url": "https://tyyszy.com/api.php/provide/vod", "type": "cms", "search": 1 },
@@ -32,3 +34,4 @@
   { "name": "金鹰点播", "url": "https://jinyingzy.com/api.php/provide/vod", "type": "cms", "search": 1 },
   { "name": "光速资源", "url": "https://api.guangsuapi.com/api.php/provide/vod", "type": "cms", "search": 1 }
 ]
+}
